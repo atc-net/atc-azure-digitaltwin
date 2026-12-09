@@ -25,8 +25,6 @@ public sealed class TwinCreateCommand : AsyncCommand<TwinCreateCommandSettings>
         TwinCreateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var twinId = settings.TwinId;
         var modelId = settings.ModelId;
         var modelVersion = settings.ModelVersion;

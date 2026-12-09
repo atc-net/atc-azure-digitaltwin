@@ -25,8 +25,6 @@ public sealed class RelationshipCreateCommand : AsyncCommand<RelationshipCreateC
         RelationshipCreateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var sourceTwinId = settings.SourceTwinId;
         var targetTwinId = settings.TargetTwinId;
         var relationshipName = settings.RelationshipName;

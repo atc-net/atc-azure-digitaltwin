@@ -27,8 +27,6 @@ public sealed class RelationshipGetIncomingCommand : AsyncCommand<TwinCommandSet
         TwinCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var twinId = settings.TwinId;
         logger.LogInformation($"Getting incoming relationships for twin with id '{twinId}'");
 

@@ -27,8 +27,6 @@ public sealed class EventRouteGetAllCommand : AsyncCommand<ConnectionBaseCommand
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         try
         {
             var digitalTwinService = DigitalTwinServiceFactory.Create(

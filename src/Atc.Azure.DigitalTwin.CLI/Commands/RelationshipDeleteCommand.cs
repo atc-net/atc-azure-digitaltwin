@@ -25,8 +25,6 @@ public sealed class RelationshipDeleteCommand : AsyncCommand<RelationshipCommand
         RelationshipCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var twinId = settings.TwinId;
         var relationshipName = settings.RelationshipName;
 

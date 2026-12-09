@@ -26,8 +26,6 @@ public sealed class ModelDeleteAllCommand : AsyncCommand<ConnectionBaseCommandSe
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         try
         {
             var digitalTwinService = DigitalTwinServiceFactory.Create(

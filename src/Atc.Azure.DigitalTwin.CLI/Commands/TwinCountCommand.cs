@@ -25,8 +25,6 @@ public sealed class TwinCountCommand : AsyncCommand<ConnectionBaseCommandSetting
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         logger.LogInformation("Finding all twins");
 
         var digitalTwinService = DigitalTwinServiceFactory.Create(

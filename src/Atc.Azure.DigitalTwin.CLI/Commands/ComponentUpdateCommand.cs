@@ -25,8 +25,6 @@ public sealed class ComponentUpdateCommand : AsyncCommand<ComponentUpdateCommand
         ComponentUpdateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var twinId = settings.TwinId;
         var componentName = settings.ComponentName;
 

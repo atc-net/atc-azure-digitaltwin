@@ -25,8 +25,6 @@ public sealed class QueryCommand : AsyncCommand<QueryCommandSettings>
         QueryCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         logger.LogInformation($"Executing query: {settings.Query}");
 
         try

@@ -27,8 +27,6 @@ public sealed class EventRouteGetSingleCommand : AsyncCommand<EventRouteCommandS
         EventRouteCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var eventRouteId = settings.EventRouteId;
 
         logger.LogInformation($"Getting event route '{eventRouteId}'");

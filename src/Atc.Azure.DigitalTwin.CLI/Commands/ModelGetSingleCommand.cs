@@ -27,8 +27,6 @@ public sealed class ModelGetSingleCommand : AsyncCommand<ModelCommandSettings>
         ModelCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var modelId = settings.ModelId;
 
         logger.LogInformation($"Getting Model with id '{modelId}'");

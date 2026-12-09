@@ -27,8 +27,6 @@ public sealed class ModelGetAllCommand : AsyncCommand<ConnectionBaseCommandSetti
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         try
         {
             var digitalTwinService = DigitalTwinServiceFactory.Create(

@@ -25,8 +25,6 @@ public sealed class EventRouteDeleteCommand : AsyncCommand<EventRouteCommandSett
         EventRouteCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var eventRouteId = settings.EventRouteId;
 
         logger.LogInformation($"Deleting event route '{eventRouteId}'");
