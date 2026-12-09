@@ -7,6 +7,7 @@ global using Atc.Azure.DigitalTwin.Extensions;
 global using Atc.Azure.DigitalTwin.Options;
 global using Atc.Azure.DigitalTwin.Parsers;
 global using Atc.Azure.DigitalTwin.Services;
+global using Atc.Console.Spectre.Factories;
 global using Azure;
 global using Azure.DigitalTwins.Core;
 global using Azure.Identity;

@@ -59,12 +59,12 @@ public sealed class ProgramTests
         // Arrange
         using var output = new StringWriter();
         var console = AnsiConsole.Create(new AnsiConsoleSettings { Out = new AnsiConsoleOutput(output) });
-        var app = new CommandApp();
+        var app = CommandAppFactory.Create(new ServiceCollection());
         app.ConfigureCommands();
         app.Configure(config => config.ConfigureConsole(console));
 
         // Act
-        var exitCode = await Program.RunAsync(app, args, TestContext.Current.CancellationToken);
+        var exitCode = await app.RunAsync(args, TestContext.Current.CancellationToken);
 
         // Assert
         exitCode.Should().Be(ConsoleExitStatusCodes.Failure);

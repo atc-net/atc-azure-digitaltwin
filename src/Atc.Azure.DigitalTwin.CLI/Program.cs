@@ -38,29 +38,7 @@ public static class Program
 
         var app = CommandAppFactory.Create(serviceCollection);
         app.ConfigureCommands();
-        return await RunAsync(app, args);
-    }
-
-    /// <summary>
-    /// Runs the command and returns its exit code: <see cref="ConsoleExitStatusCodes.Success"/> or
-    /// <see cref="ConsoleExitStatusCodes.Failure"/>. Spectre returns a negative number for invalid arguments
-    /// (an unknown option or a validation error), which is returned as <see cref="ConsoleExitStatusCodes.Failure"/>.
-    /// </summary>
-    /// <param name="app">The configured command application.</param>
-    /// <param name="args">The command-line arguments.</param>
-    /// <param name="cancellationToken">A token that cancels the command.</param>
-    /// <returns>The exit code.</returns>
-    public static async Task<int> RunAsync(
-        ICommandApp app,
-        string[] args,
-        CancellationToken cancellationToken = default)
-    {
-        ArgumentNullException.ThrowIfNull(app);
-
-        var exitCode = await app.RunAsync(args, cancellationToken);
-        return exitCode < 0
-            ? ConsoleExitStatusCodes.Failure
-            : exitCode;
+        return await app.RunAsync(args);
     }
 
     /// <summary>
