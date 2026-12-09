@@ -1,8 +1,8 @@
 namespace Atc.Azure.DigitalTwin.Parsers;
 
-/// <summary>
+/// <content>
 /// DigitalTwinParser LoggerMessages.
-/// </summary>
+/// </content>
 [SuppressMessage("Design", "MA0048:File name must match type name", Justification = "OK - By Design")]
 public sealed partial class DigitalTwinParser
 {

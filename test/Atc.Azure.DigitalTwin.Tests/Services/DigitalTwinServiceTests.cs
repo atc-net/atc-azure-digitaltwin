@@ -68,7 +68,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.Id.Should().Be("dtmi:test:Model;1");
+        result.Id.Should().Be("dtmi:test:Model;1");
     }
 
     [Fact]
@@ -313,7 +313,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.Id.Should().Be("twin-1");
+        result.Id.Should().Be("twin-1");
     }
 
     [Fact]
@@ -400,7 +400,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
         // Assert
         result.Should().NotBeNull();
         result.Should().HaveCount(1);
-        result![0].Id.Should().Be("twin-1");
+        result[0].Id.Should().Be("twin-1");
     }
 
     [Fact]
@@ -645,7 +645,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
         // Assert
         result.Should().NotBeNull();
         result.Should().HaveCount(1);
-        result![0].Id.Should().Be("rel-1");
+        result[0].Id.Should().Be("rel-1");
     }
 
     [Fact]
@@ -905,7 +905,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
         // Assert
         result.Should().NotBeNull();
         result.Should().HaveCount(1);
-        result![0].Id.Should().Be("twin-1");
+        result[0].Id.Should().Be("twin-1");
     }
 
     [Fact]
@@ -949,7 +949,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.Values.Should().HaveCount(1);
+        result.Values.Should().HaveCount(1);
         result.Values[0].Id.Should().Be("twin-1");
     }
 
@@ -1110,7 +1110,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.EndpointName.Should().Be("endpoint-1");
+        result.EndpointName.Should().Be("endpoint-1");
     }
 
     [Fact]
@@ -1144,7 +1144,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
         // Assert
         result.Should().NotBeNull();
         result.Should().HaveCount(1);
-        result![0].EndpointName.Should().Be("endpoint-1");
+        result[0].EndpointName.Should().Be("endpoint-1");
     }
 
     [Fact]
@@ -1340,7 +1340,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.Id.Should().Be("rel-1");
+        result.Id.Should().Be("rel-1");
     }
 
     [Fact]
@@ -1395,7 +1395,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.Id.Should().Be("rel-1");
+        result.Id.Should().Be("rel-1");
     }
 
     [Fact]
@@ -1644,7 +1644,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
 
         // Assert
         result.Should().NotBeNull();
-        result!.InputBlobUri.Should().Be(inputUri);
+        result.InputBlobUri.Should().Be(inputUri);
     }
 
     [Fact]

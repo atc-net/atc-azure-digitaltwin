@@ -6,7 +6,7 @@ public sealed class DigitalTwinOptionsExtensionsTests
     public void GetCredentialOptions_NullOptions_ThrowsArgumentNullException()
     {
         // Act
-        var act = () => DigitalTwinOptionsExtensions.GetCredentialOptions(null!);
+        var act = () => DigitalTwinOptionsExtensions.GetCredentialOptions(null);
 
         // Assert
         act.Should().Throw<ArgumentNullException>();

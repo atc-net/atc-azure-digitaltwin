@@ -45,7 +45,7 @@ public sealed class DigitalTwinParserTests
 
         // Assert
         interfaces.Should().NotBeNullOrEmpty();
-        interfaces!.Values.Should().Contain(e => e.EntityKind == DTEntityKind.Interface);
+        interfaces.Values.Should().Contain(e => e.EntityKind == DTEntityKind.Interface);
     }
 
     [Fact]
@@ -116,7 +116,7 @@ public sealed class DigitalTwinParserTests
         // Assert
         succeeded.Should().BeTrue();
         interfaces.Should().NotBeNull();
-        interfaces!.Keys.Should().Contain(new Dtmi("dtmi:com:example:Thermostat;1"));
+        interfaces.Keys.Should().Contain(new Dtmi("dtmi:com:example:Thermostat;1"));
         interfaces.Keys.Should().Contain(new Dtmi("dtmi:com:example:Room;1"));
     }
 
