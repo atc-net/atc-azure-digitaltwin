@@ -1,6 +1,7 @@
 global using System.Text.Json;
 global using Atc.Azure.DigitalTwin.CLI;
 global using Atc.Azure.DigitalTwin.CLI.Commands.Settings;
+global using Atc.Azure.DigitalTwin.CLI.Extensions;
 global using Atc.Azure.DigitalTwin.Comparisons;
 global using Atc.Azure.DigitalTwin.Extensions;
 global using Atc.Azure.DigitalTwin.Options;
@@ -13,3 +14,5 @@ global using Microsoft.Azure.DigitalTwins.Parser;
 global using Microsoft.Extensions.DependencyInjection;
 global using Microsoft.Extensions.Logging.Abstractions;
 global using NSubstitute.ExceptionExtensions;
+global using Spectre.Console;
+global using Spectre.Console.Cli;

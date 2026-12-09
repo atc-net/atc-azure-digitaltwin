@@ -9,6 +9,9 @@ public static class CommandAppExtensions
 
         app.Configure(config =>
         {
+            config.SetApplicationName(Program.PackageId);
+            config.SetApplicationVersion(Program.GetDisplayVersion());
+
             config.AddBranch("model", ConfigureModelCommands());
             config.AddBranch("route", ConfigureEventRouteCommands());
             config.AddBranch("twin", ConfigureTwinCommands());

@@ -43,4 +43,8 @@ public sealed class ProgramTests
         options.OptOutEnvironmentVariable.Should().Be("ATC_AZURE_DIGITALTWIN_NO_UPDATE_CHECK");
         options.CurrentVersion.Should().NotBeNull();
     }
+
+    [Fact]
+    public void GetDisplayVersion_IsTheVersionWithoutTheSourceRevision()
+        => Program.GetDisplayVersion().Should().NotBeNullOrEmpty().And.NotContain("+");
 }
