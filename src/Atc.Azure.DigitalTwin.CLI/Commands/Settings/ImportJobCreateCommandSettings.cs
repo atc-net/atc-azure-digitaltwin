@@ -20,11 +20,11 @@ public sealed class ImportJobCreateCommandSettings : ImportJobCommandSettings
 
         if (string.IsNullOrEmpty(InputBlobUri))
         {
-            return ValidationResult.Error($"{nameof(InputBlobUri)} is missing.");
+            return ValidationResult.Error("--inputBlobUri is not set.");
         }
 
         return string.IsNullOrEmpty(OutputBlobUri)
-            ? ValidationResult.Error($"{nameof(OutputBlobUri)} is missing.")
+            ? ValidationResult.Error("--outputBlobUri is not set.")
             : ValidationResult.Success();
     }
 }

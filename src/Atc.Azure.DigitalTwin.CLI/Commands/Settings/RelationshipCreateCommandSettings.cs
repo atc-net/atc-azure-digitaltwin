@@ -24,17 +24,17 @@ public sealed class RelationshipCreateCommandSettings : ConnectionBaseCommandSet
 
         if (string.IsNullOrEmpty(SourceTwinId))
         {
-            return ValidationResult.Error($"{nameof(SourceTwinId)} is missing.");
+            return ValidationResult.Error("--source-twinId is not set.");
         }
 
         if (string.IsNullOrEmpty(TargetTwinId))
         {
-            return ValidationResult.Error($"{nameof(TargetTwinId)} is missing.");
+            return ValidationResult.Error("--target-twinId is not set.");
         }
 
         if (string.IsNullOrEmpty(RelationshipName))
         {
-            return ValidationResult.Error($"{nameof(RelationshipName)} is missing.");
+            return ValidationResult.Error("--relationshipName is not set.");
         }
 
         return ValidationResult.Success();

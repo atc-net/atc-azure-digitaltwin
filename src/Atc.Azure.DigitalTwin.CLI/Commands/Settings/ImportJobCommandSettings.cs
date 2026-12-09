@@ -15,7 +15,7 @@ public class ImportJobCommandSettings : ConnectionBaseCommandSettings
         }
 
         return string.IsNullOrEmpty(JobId)
-            ? ValidationResult.Error($"{nameof(JobId)} is missing.")
+            ? ValidationResult.Error("--jobId is not set.")
             : ValidationResult.Success();
     }
 }

@@ -24,17 +24,17 @@ public sealed class TwinCreateCommandSettings : TwinCommandSettings
 
         if (string.IsNullOrEmpty(ModelId))
         {
-            return ValidationResult.Error($"{nameof(ModelId)} is missing.");
+            return ValidationResult.Error("--modelId is not set.");
         }
 
         if (ModelVersion <= 0)
         {
-            return ValidationResult.Error($"{nameof(ModelVersion)} must be positive number.");
+            return ValidationResult.Error("--modelVersion must be a positive number.");
         }
 
         if (string.IsNullOrEmpty(JsonPayload))
         {
-            return ValidationResult.Error($"{nameof(JsonPayload)} is missing.");
+            return ValidationResult.Error("--jsonPayload is not set.");
         }
 
         return ValidationResult.Success();

@@ -19,7 +19,7 @@ public class TelemetryPublishCommandSettings : TwinCommandSettings
         }
 
         return string.IsNullOrEmpty(Payload)
-            ? ValidationResult.Error($"{nameof(Payload)} is missing.")
+            ? ValidationResult.Error("--payload is not set.")
             : ValidationResult.Success();
     }
 }

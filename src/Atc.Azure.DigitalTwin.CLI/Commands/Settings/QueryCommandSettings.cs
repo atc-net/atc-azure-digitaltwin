@@ -15,7 +15,7 @@ public class QueryCommandSettings : ConnectionBaseCommandSettings
         }
 
         return string.IsNullOrEmpty(Query)
-            ? ValidationResult.Error($"{nameof(Query)} is missing.")
+            ? ValidationResult.Error("--query is not set.")
             : ValidationResult.Success();
     }
 }
