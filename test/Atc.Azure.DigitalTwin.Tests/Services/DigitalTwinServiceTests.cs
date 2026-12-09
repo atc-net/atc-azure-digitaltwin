@@ -1859,7 +1859,7 @@ public sealed class DigitalTwinServiceTests : IDisposable
     {
         // Arrange
         const string componentJson = """{ "temperature": 25.0 }""";
-        var component = JsonDocument.Parse(componentJson).RootElement;
+        var component = JsonElement.Parse(componentJson);
         var mockResponse = TrackResponse(Substitute.For<Response>());
 
         mockClient

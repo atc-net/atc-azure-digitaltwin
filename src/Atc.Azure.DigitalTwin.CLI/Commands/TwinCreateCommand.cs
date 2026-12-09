@@ -32,7 +32,7 @@ public sealed class TwinCreateCommand : AsyncCommand<TwinCreateCommandSettings>
         var modelVersion = settings.ModelVersion;
         var jsonPayload = settings.JsonPayload;
 
-        var inputData = JsonDocument.Parse(jsonPayload).RootElement.Clone();
+        var inputData = JsonElement.Parse(jsonPayload);
         var twinData = MergeWithTwinModelBase(inputData, modelId, modelVersion);
 
         logger.LogInformation($"Creating twin with id '{twinId}' on model with id '{modelId}' on version '{modelVersion}' with payload '{jsonPayload}'");
@@ -86,7 +86,7 @@ public sealed class TwinCreateCommand : AsyncCommand<TwinCreateCommandSettings>
         // Load predefined base properties from TwinModelBase, skipping metadata since we've already handled it
         var baseProperties = new TwinModelBase(modelId, modelVersion);
         var baseJson = JsonSerializer.Serialize(baseProperties);
-        var baseData = JsonDocument.Parse(baseJson).RootElement;
+        var baseData = JsonElement.Parse(baseJson);
 
         // Skip $metadata from baseProperties if it's included there, add other properties to mergedObject
         foreach (var property in baseData.EnumerateObject())
