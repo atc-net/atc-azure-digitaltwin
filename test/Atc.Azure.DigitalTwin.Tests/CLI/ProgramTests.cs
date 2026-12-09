@@ -47,4 +47,27 @@ public sealed class ProgramTests
     [Fact]
     public void GetDisplayVersion_IsTheVersionWithoutTheSourceRevision()
         => Program.GetDisplayVersion().Should().NotBeNullOrEmpty().And.NotContain("+");
+
+    [Theory]
+    [InlineData("Unknown option 'bogus'", "model", "validate", "-d", "models", "--bogus")]
+    [InlineData("--directoryPath is not set.", "model", "validate")]
+    [InlineData("--tenantId is not set.", "twin", "get", "-t", "twin-1")]
+    public async Task RunAsync_InvalidArguments_ReturnsFailure(
+        string expectedError,
+        params string[] args)
+    {
+        // Arrange
+        using var output = new StringWriter();
+        var console = AnsiConsole.Create(new AnsiConsoleSettings { Out = new AnsiConsoleOutput(output) });
+        var app = new CommandApp();
+        app.ConfigureCommands();
+        app.Configure(config => config.ConfigureConsole(console));
+
+        // Act
+        var exitCode = await Program.RunAsync(app, args, TestContext.Current.CancellationToken);
+
+        // Assert
+        exitCode.Should().Be(ConsoleExitStatusCodes.Failure);
+        output.ToString().Should().Contain(expectedError);
+    }
 }
