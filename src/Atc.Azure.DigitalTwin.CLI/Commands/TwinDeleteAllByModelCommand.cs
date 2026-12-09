@@ -25,8 +25,6 @@ public sealed class TwinDeleteAllByModelCommand : AsyncCommand<ModelCommandSetti
         ModelCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var digitalTwinService = DigitalTwinServiceFactory.Create(
             loggerFactory,
             settings.TenantId!,

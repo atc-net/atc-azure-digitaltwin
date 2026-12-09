@@ -25,8 +25,6 @@ public sealed class ImportJobGetAllCommand : AsyncCommand<ConnectionBaseCommandS
         ConnectionBaseCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         logger.LogInformation("Getting all import jobs");
 
         try

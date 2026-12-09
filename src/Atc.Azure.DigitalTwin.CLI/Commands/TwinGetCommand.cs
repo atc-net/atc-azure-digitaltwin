@@ -26,8 +26,6 @@ public sealed class TwinGetCommand : AsyncCommand<TwinCommandSettings>
         TwinCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var digitalTwinService = DigitalTwinServiceFactory.Create(
             loggerFactory,
             settings.TenantId!,

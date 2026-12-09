@@ -25,8 +25,6 @@ public sealed class ModelDecommissionCommand : AsyncCommand<ModelCommandSettings
         ModelCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var modelId = settings.ModelId;
         logger.LogInformation($"Decommissioning Model with id '{modelId}'");
 

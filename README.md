@@ -255,6 +255,19 @@ atc-azure-digitaltwin model --help
 atc-azure-digitaltwin twin relationship get --help
 ```
 
+## ⚙️ Environment Variables
+
+| Variable | Description |
+|----------|-------------|
+| `ATC_AZURE_DIGITALTWIN_NO_UPDATE_CHECK=1` | Disable the NuGet update check on startup |
+
+In a terminal, the tool starts with the ATC banner and checks nuget.org for a newer version, for at most 2 seconds.
+When there is one, it shows the `dotnet tool update -g atc-azure-digitaltwin` command.
+
+The banner and the update check are skipped when the output is redirected (a pipe, a CI log, a coding agent) and
+for `--version`, so standard output holds only the result. The update check is also skipped for `--help` and
+suppressed in CI environments (`CI` set to `true` or `1`).
+
 ## 📂 Sample
 
 See the [sample console application](./sample/Atc.Azure.DigitalTwin.Console.Sample/) for a complete example demonstrating model validation, twin creation, querying, and cleanup using the DTDL models in the [models folder](./sample/models/).

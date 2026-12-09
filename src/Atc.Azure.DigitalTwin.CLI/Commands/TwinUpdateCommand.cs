@@ -25,8 +25,6 @@ public sealed class TwinUpdateCommand : AsyncCommand<TwinUpdateCommandSettings>
         TwinUpdateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var twinId = settings.TwinId;
         var jsonPatch = settings.JsonPatch;
 

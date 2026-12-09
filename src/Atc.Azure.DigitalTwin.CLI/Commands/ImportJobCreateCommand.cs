@@ -25,8 +25,6 @@ public sealed class ImportJobCreateCommand : AsyncCommand<ImportJobCreateCommand
         ImportJobCreateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var jobId = settings.JobId;
 
         logger.LogInformation($"Creating import job '{jobId}'");

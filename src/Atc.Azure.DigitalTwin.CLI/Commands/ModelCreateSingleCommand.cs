@@ -25,8 +25,6 @@ public sealed class ModelCreateSingleCommand : AsyncCommand<ModelUploadSingleSet
         ModelUploadSingleSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var directoryPath = settings.DirectoryPath;
         var directoryInfo = new DirectoryInfo(directoryPath);
 

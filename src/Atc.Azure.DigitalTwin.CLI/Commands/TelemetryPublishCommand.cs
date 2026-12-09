@@ -25,8 +25,6 @@ public sealed class TelemetryPublishCommand : AsyncCommand<TelemetryPublishComma
         TelemetryPublishCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         try
         {
             var digitalTwinService = DigitalTwinServiceFactory.Create(

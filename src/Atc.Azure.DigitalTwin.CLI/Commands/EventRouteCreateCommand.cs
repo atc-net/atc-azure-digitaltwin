@@ -25,8 +25,6 @@ public sealed class EventRouteCreateCommand : AsyncCommand<EventRouteCreateComma
         EventRouteCreateCommandSettings settings,
         CancellationToken cancellationToken)
     {
-        ConsoleHelper.WriteHeader();
-
         var eventRouteId = settings.EventRouteId;
         var endpointName = settings.EndpointName;
         var filter = settings.Filter;
