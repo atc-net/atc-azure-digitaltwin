@@ -124,6 +124,7 @@ public static class Program
         IReadOnlyList<BasicDigitalTwin> twinList)
     {
         var twinsByModel = new Dictionary<string, int>(StringComparer.Ordinal);
+
         foreach (var twin in twinList)
         {
             var modelId = twin.Metadata.ModelId;

@@ -24,6 +24,7 @@ public sealed partial class DigitalTwinParser : IDigitalTwinParser
         catch (ParsingException ex)
         {
             LogParseFailed(ex);
+
             foreach (var error in ex.Errors)
             {
                 LogParseError($"Message: {error.Message}, PrimaryID: {error.PrimaryID}, SecondaryID: {error.SecondaryID}, Property: {error.Property}");

@@ -45,6 +45,7 @@ public sealed class ImportJobGetAllCommand : AsyncCommand<ConnectionBaseCommandS
             }
 
             logger.LogInformation($"Found {result.Count} import job(s)");
+
             foreach (var job in result)
             {
                 logger.LogInformation($"  Job '{job.Id}': Status={job.Status}, Created={job.CreatedDateTime}");
