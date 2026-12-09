@@ -121,7 +121,7 @@ public sealed class ModelRepositoryServiceTests
 
     [Fact]
     public Task LoadModelContent_NullPath_ThrowsArgumentNullException()
-        => Assert.ThrowsAsync<ArgumentNullException>(() => sut.LoadModelContentAsync(null!, TestContext.Current.CancellationToken));
+        => Assert.ThrowsAsync<ArgumentNullException>(() => sut.LoadModelContentAsync(null, TestContext.Current.CancellationToken));
 
     [Fact]
     public async Task LoadModelContent_NonExistentDirectory_ReturnsFalse()

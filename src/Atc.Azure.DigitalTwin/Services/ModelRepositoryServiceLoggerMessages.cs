@@ -1,8 +1,8 @@
 namespace Atc.Azure.DigitalTwin.Services;
 
-/// <summary>
+/// <content>
 /// ModelRepositoryService LoggerMessages.
-/// </summary>
+/// </content>
 [SuppressMessage("Design", "MA0048:File name must match type name", Justification = "OK - By Design")]
 public sealed partial class ModelRepositoryService
 {

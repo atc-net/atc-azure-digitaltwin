@@ -148,7 +148,7 @@ public sealed class DigitalTwinInterfaceInfoComparerTests
     public void GetHashCode_NullObj_ThrowsArgumentNullException()
     {
         // Act
-        var act = () => sut.GetHashCode(null!);
+        var act = () => sut.GetHashCode(null);
 
         // Assert
         act.Should().Throw<ArgumentNullException>();
