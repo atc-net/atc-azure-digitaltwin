@@ -1,5 +1,30 @@
 # Changelog
 
+## [3.1.0](https://github.com/atc-net/atc-azure-digitaltwin/compare/v3.0.0...v3.1.0) (2026-12-09)
+
+
+### New features
+
+* **cli:** show the ATC startup banner and check NuGet for a newer version ([0f04583](https://github.com/atc-net/atc-azure-digitaltwin/commit/0f04583ea264e51d3fe01d54c46a5a80598fc8ec))
+
+
+### Upgrades
+
+* **deps:** update Atc, Atc.Console.Spectre and Atc.Analyzer to the newest versions ([2e0462b](https://github.com/atc-net/atc-azure-digitaltwin/commit/2e0462b779b18b06b24210eb4ecaf2cec996b84f))
+* **deps:** update Atc.Console.Spectre to the newest version ([dccd34f](https://github.com/atc-net/atc-azure-digitaltwin/commit/dccd34f1a21ff7cacd07c0da926c18a0247d8e7a))
+* **deps:** update Azure.Identity and System.Linq.Async ([6b11e09](https://github.com/atc-net/atc-azure-digitaltwin/commit/6b11e097af9c2e2696313eb73150ddbb5897db5a))
+* **deps:** update packages with known vulnerabilities ([139bc54](https://github.com/atc-net/atc-azure-digitaltwin/commit/139bc54045f0d2c4a4b3cb3fec87601d3c70ffe1))
+
+
+### Bug fixes
+
+* **cli:** exit with code 1 for invalid arguments ([cbda221](https://github.com/atc-net/atc-azure-digitaltwin/commit/cbda2212c3175ce0c6dcf38b68b79c83c1d31924))
+* **cli:** make the examples in the help and the README parse ([2e1d0e9](https://github.com/atc-net/atc-azure-digitaltwin/commit/2e1d0e97980adc3a5893cb36f9fc3339d032da3d))
+* **cli:** name the option in validation errors ([368be2a](https://github.com/atc-net/atc-azure-digitaltwin/commit/368be2a6666617c176b70abd066e56c42ad527e7))
+* **cli:** print the version for -v and --version ([06b9d80](https://github.com/atc-net/atc-azure-digitaltwin/commit/06b9d8092041e10da3a90164f405a8dc9965aa07))
+* **cli:** refuse options a command does not have ([a5cf729](https://github.com/atc-net/atc-azure-digitaltwin/commit/a5cf729a7fed0741ca3c010268f0e0d8f374eda3))
+* use JsonElement.Parse so the Release build passes CA2026 ([3af8f63](https://github.com/atc-net/atc-azure-digitaltwin/commit/3af8f63b20843647fdd0d4058790db9876b8b31a))
+
 ## [3.0.0](https://github.com/atc-net/atc-azure-digitaltwin/compare/v2.0.0...v3.0.0) (2026-02-21)
 
 
