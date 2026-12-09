@@ -181,7 +181,7 @@ atc-azure-digitaltwin model delete all --tenantId <tenant-id> -a <adt-instance-u
 atc-azure-digitaltwin twin count --tenantId <tenant-id> -a <adt-instance-url>
 
 # Create a twin
-atc-azure-digitaltwin twin create --tenantId <tenant-id> -a <adt-instance-url> -t <twin-id> -m <model-id> -modelVersion <version> --jsonPayload <json>
+atc-azure-digitaltwin twin create --tenantId <tenant-id> -a <adt-instance-url> -t <twin-id> -m <model-id> --modelVersion <version> --jsonPayload <json>
 
 # Get a twin
 atc-azure-digitaltwin twin get --tenantId <tenant-id> -a <adt-instance-url> -t <twin-id>
