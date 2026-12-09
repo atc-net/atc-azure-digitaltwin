@@ -124,6 +124,7 @@ public sealed class ModelDeleteAllCommand : AsyncCommand<ConnectionBaseCommandSe
         var referencedInterfaces = GetInterfacesWithReferences(interfacesToDelete);
 
         var toDelete = new List<DTInterfaceInfo>();
+
         foreach (var @interface in interfacesToDelete)
         {
             if (referencedInterfaces.TryGetValue(@interface.Id, out _))
@@ -142,6 +143,7 @@ public sealed class ModelDeleteAllCommand : AsyncCommand<ConnectionBaseCommandSe
         List<DTInterfaceInfo> interfacesToDelete)
     {
         var referenced = new Dictionary<Dtmi, DTInterfaceInfo>();
+
         foreach (var @interface in interfacesToDelete)
         {
             foreach (var ext in @interface.Extends)

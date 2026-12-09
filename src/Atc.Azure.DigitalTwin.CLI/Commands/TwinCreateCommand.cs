@@ -130,6 +130,7 @@ public sealed class TwinCreateCommand : AsyncCommand<TwinCreateCommandSettings>
     {
         var expando = new ExpandoObject();
         IDictionary<string, object?> dict = expando;
+
         foreach (var property in element.EnumerateObject())
         {
             var value = JsonElementToObject(property.Value);

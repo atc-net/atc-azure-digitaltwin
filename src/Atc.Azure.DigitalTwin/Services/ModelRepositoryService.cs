@@ -113,6 +113,7 @@ public sealed partial class ModelRepositoryService : IModelRepositoryService
         catch (ParsingException pe)
         {
             LogParseFailed(pe.GetLastInnerMessage());
+
             foreach (var error in pe.Errors)
             {
                 LogParseError($"Message: {error.Message}, PrimaryID: {error.PrimaryID}, SecondaryID: {error.SecondaryID}, Property: {error.Property}");
@@ -289,6 +290,7 @@ public sealed partial class ModelRepositoryService : IModelRepositoryService
         HashSet<int> unparseable)
     {
         var queue = new Queue<int>();
+
         for (var i = 0; i < models.Count; i++)
         {
             if (!unparseable.Contains(i) && inDegree[i] == 0)
@@ -309,6 +311,7 @@ public sealed partial class ModelRepositoryService : IModelRepositoryService
             foreach (var dependent in dependencies[current])
             {
                 inDegree[dependent]--;
+
                 if (inDegree[dependent] == 0)
                 {
                     queue.Enqueue(dependent);

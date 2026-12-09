@@ -42,12 +42,14 @@ public sealed class TwinDeleteAllCommand : AsyncCommand<ConnectionBaseCommandSet
         }
 
         logger.LogInformation("Step 2: Find and remove relationships for each twin.");
+
         foreach (var twinId in twinList)
         {
             await digitalTwinService.DeleteRelationshipsAsync(twinId, cancellationToken);
         }
 
         logger.LogInformation("Step 3: Delete all twins");
+
         foreach (var twinId in twinList)
         {
             var (succeeded, errorMessage) = await digitalTwinService.DeleteTwinAsync(twinId, cancellationToken: cancellationToken);

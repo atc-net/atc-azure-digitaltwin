@@ -46,6 +46,7 @@ public sealed class ModelGetAllCommand : AsyncCommand<ConnectionBaseCommandSetti
             foreach (var digitalTwinsModelData in models)
             {
                 logger.LogInformation($"ModelId: '{digitalTwinsModelData.Id}'");
+
                 if (digitalTwinsModelData.DtdlModel != null)
                 {
                     logger.LogInformation(JsonSerializer.Serialize(digitalTwinsModelData.DtdlModel, jsonSerializerOptions));

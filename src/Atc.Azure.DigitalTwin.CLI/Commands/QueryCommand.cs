@@ -46,6 +46,7 @@ public sealed class QueryCommand : AsyncCommand<QueryCommandSettings>
             logger.LogInformation($"Query returned {results.Count} result(s)");
 
             var jsonOptions = new JsonSerializerOptions { WriteIndented = true };
+
             foreach (var twin in results)
             {
                 var json = JsonSerializer.Serialize(twin, jsonOptions);

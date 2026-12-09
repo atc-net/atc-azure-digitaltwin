@@ -43,6 +43,7 @@ public sealed class TwinCountCommand : AsyncCommand<ConnectionBaseCommandSetting
         }
 
         var twinsByModel = new Dictionary<string, int>(StringComparer.Ordinal);
+
         foreach (var twin in twinList)
         {
             var modelId = twin.Metadata.ModelId;
