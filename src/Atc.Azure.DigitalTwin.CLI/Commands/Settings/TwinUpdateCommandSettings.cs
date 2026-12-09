@@ -15,7 +15,7 @@ public sealed class TwinUpdateCommandSettings : TwinCommandSettings
         }
 
         return string.IsNullOrEmpty(JsonPatch)
-            ? ValidationResult.Error($"{nameof(JsonPatch)} is missing.")
+            ? ValidationResult.Error("--jsonPatch is not set.")
             : ValidationResult.Success();
     }
 }

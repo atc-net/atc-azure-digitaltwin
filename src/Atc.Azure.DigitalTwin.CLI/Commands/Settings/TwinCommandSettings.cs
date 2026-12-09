@@ -15,7 +15,7 @@ public class TwinCommandSettings : ConnectionBaseCommandSettings
         }
 
         return string.IsNullOrEmpty(TwinId)
-            ? ValidationResult.Error($"{nameof(TwinId)} is missing.")
+            ? ValidationResult.Error("--twinId is not set.")
             : ValidationResult.Success();
     }
 }

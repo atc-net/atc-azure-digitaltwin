@@ -21,12 +21,12 @@ public sealed class RelationshipCommandSettings : ConnectionBaseCommandSettings
 
         if (string.IsNullOrEmpty(TwinId))
         {
-            return ValidationResult.Error($"{nameof(TwinId)} is missing.");
+            return ValidationResult.Error("--twinId is not set.");
         }
 
         if (string.IsNullOrEmpty(RelationshipName))
         {
-            return ValidationResult.Error($"{nameof(RelationshipName)} is missing.");
+            return ValidationResult.Error("--relationshipName is not set.");
         }
 
         return ValidationResult.Success();

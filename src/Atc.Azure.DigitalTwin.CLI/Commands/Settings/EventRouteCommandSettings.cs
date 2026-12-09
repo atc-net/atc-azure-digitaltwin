@@ -15,7 +15,7 @@ public class EventRouteCommandSettings : ConnectionBaseCommandSettings
         }
 
         return string.IsNullOrEmpty(EventRouteId)
-            ? ValidationResult.Error($"{nameof(EventRouteId)} is missing.")
+            ? ValidationResult.Error("--eventRouteId is not set.")
             : ValidationResult.Success();
     }
 }

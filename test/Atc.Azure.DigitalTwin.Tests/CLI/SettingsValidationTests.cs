@@ -16,6 +16,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--tenantId is not set.");
     }
 
     [Fact]
@@ -32,6 +33,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--adtInstanceUrl is not set.");
     }
 
     [Fact]
@@ -66,6 +68,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--twinId is not set.");
     }
 
     [Fact]
@@ -82,6 +85,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--tenantId is not set.");
     }
 
     [Fact]
@@ -120,6 +124,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--modelId is not set.");
     }
 
     [Fact]
@@ -141,6 +146,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--modelVersion must be a positive number.");
     }
 
     [Fact]
@@ -161,6 +167,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--jsonPayload is not set.");
     }
 
     [Fact]
@@ -200,6 +207,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--jsonPatch is not set.");
     }
 
     [Fact]
@@ -236,6 +244,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--modelId is not set.");
     }
 
     [Fact]
@@ -267,6 +276,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--directoryPath is not set.");
     }
 
     [Fact]
@@ -301,6 +311,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--directoryPath is not set.");
     }
 
     [Fact]
@@ -337,6 +348,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--directoryPath is not set.");
     }
 
     [Fact]
@@ -372,6 +384,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--eventRouteId is not set.");
     }
 
     [Fact]
@@ -408,6 +421,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--endpointName is not set.");
     }
 
     [Fact]
@@ -444,6 +458,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--query is not set.");
     }
 
     [Fact]
@@ -479,6 +494,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--jobId is not set.");
     }
 
     [Fact]
@@ -516,6 +532,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--inputBlobUri is not set.");
     }
 
     [Fact]
@@ -535,6 +552,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--outputBlobUri is not set.");
     }
 
     [Fact]
@@ -573,6 +591,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--componentName is not set.");
     }
 
     [Fact]
@@ -611,6 +630,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--jsonPatch is not set.");
     }
 
     [Fact]
@@ -649,6 +669,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--payload is not set.");
     }
 
     [Fact]
@@ -706,6 +727,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--twinId is not set.");
     }
 
     [Fact]
@@ -724,6 +746,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--relationshipName is not set.");
     }
 
     [Fact]
@@ -762,6 +785,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--source-twinId is not set.");
     }
 
     [Fact]
@@ -781,6 +805,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--target-twinId is not set.");
     }
 
     [Fact]
@@ -800,6 +825,7 @@ public sealed class SettingsValidationTests
 
         // Assert
         result.Successful.Should().BeFalse();
+        result.Message.Should().Be("--relationshipName is not set.");
     }
 
     [Fact]

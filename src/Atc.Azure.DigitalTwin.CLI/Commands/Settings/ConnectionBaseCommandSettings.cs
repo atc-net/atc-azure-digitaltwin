@@ -20,12 +20,12 @@ public class ConnectionBaseCommandSettings : BaseCommandSettings
 
         if (string.IsNullOrWhiteSpace(TenantId))
         {
-            return ValidationResult.Error($"{nameof(TenantId)} must be present.");
+            return ValidationResult.Error("--tenantId is not set.");
         }
 
         if (string.IsNullOrWhiteSpace(AdtInstanceUrl))
         {
-            return ValidationResult.Error($"{nameof(AdtInstanceUrl)} must be present.");
+            return ValidationResult.Error("--adtInstanceUrl is not set.");
         }
 
         return ValidationResult.Success();

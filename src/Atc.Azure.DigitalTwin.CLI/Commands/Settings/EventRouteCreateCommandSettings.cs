@@ -19,7 +19,7 @@ public sealed class EventRouteCreateCommandSettings : EventRouteCommandSettings
         }
 
         return string.IsNullOrEmpty(EndpointName)
-            ? ValidationResult.Error($"{nameof(EndpointName)} is missing.")
+            ? ValidationResult.Error("--endpointName is not set.")
             : ValidationResult.Success();
     }
 }

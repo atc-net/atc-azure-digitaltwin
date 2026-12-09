@@ -15,7 +15,7 @@ public class ComponentCommandSettings : TwinCommandSettings
         }
 
         return string.IsNullOrEmpty(ComponentName)
-            ? ValidationResult.Error($"{nameof(ComponentName)} is missing.")
+            ? ValidationResult.Error("--componentName is not set.")
             : ValidationResult.Success();
     }
 }
