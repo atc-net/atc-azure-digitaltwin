@@ -11,6 +11,7 @@ public static class CommandAppExtensions
         {
             config.SetApplicationName(Program.PackageId);
             config.SetApplicationVersion(Program.GetDisplayVersion());
+            config.UseStrictParsing();
 
             config.AddBranch("model", ConfigureModelCommands());
             config.AddBranch("route", ConfigureEventRouteCommands());
